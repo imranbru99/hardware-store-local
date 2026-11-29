@@ -248,5 +248,7 @@ Staff: floor and will-call updates."],
                 ]
             );
         }
+
+        $this->call(BusinessOpsSeeder::class);
     }
 }
